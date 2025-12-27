@@ -1,0 +1,22 @@
+# Terraform files
+*.tfstate*
+.terraform/
+.terraform.lock.hcl
+
+# Environment files
+.env
+.envrc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials/Secrets
+.tfvars
+terraform.tfvars
